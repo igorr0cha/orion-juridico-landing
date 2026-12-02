@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orion Jurídico — prazos e publicações do TJDFT em um só lugar</title>
+<meta name="description" content="Plataforma para escritórios de advocacia: publicações, andamentos e prazos priorizados, com a decisão final do advogado. Projeto Integrador IV do CEUB.">
+<style>
+:root{--ink:#1B2430;--primary:#9A4D14;--muted:#5A6675;--canvas:#ECE6DB;--paper:#F4EFE6;--ok:#1F5C45;--danger:#8A1F1F;--line:#d8cfbf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--canvas);line-height:1.6}
+a{color:var(--primary)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+.wrap{width:min(1080px,100% - 2rem);margin-inline:auto}
+header{background:var(--ink);color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 0;flex-wrap:wrap}
+header strong{letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+.hero{background:linear-gradient(180deg,var(--ink),#2b3a4d);color:#fff;padding:4rem 0 4.5rem}
+.hero h1{font-size:clamp(1.9rem,4.5vw,3.1rem);line-height:1.15;margin:0 0 1rem;max-width:20ch}
+.hero p{font-size:1.15rem;max-width:58ch;color:#dde3ea;margin:0 0 1.8rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:10px;background:var(--primary);color:#fff;text-decoration:none;font-weight:600;margin:0 .6rem .6rem 0}
+.btn.ghost{background:transparent;border:1px solid #fff}
+section{padding:3.2rem 0}
+section h2{font-size:1.7rem;margin:0 0 .4rem}
+.lead{color:var(--muted);margin:0 0 1.8rem;max-width:62ch}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:1.25rem}
+.card h3{margin:0 0 .4rem;font-size:1.1rem}
+.card p{margin:0}
+.alt{background:var(--paper)}
+.alt .card{background:#fff}
+.price{font-size:1.9rem;font-weight:700;margin:.2rem 0 .6rem}
+.price small{font-size:.9rem;font-weight:400;color:var(--muted)}
+ul{padding-left:1.1rem;margin:.4rem 0 0}
+.note{font-size:.9rem;color:var(--muted);margin-top:1rem}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:14px;background:var(--ink)}
+.placeholder{display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:1rem}
+details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem}
+summary{cursor:pointer;font-weight:600}
+footer{background:var(--ink);color:#cfd6de;padding:2rem 0;font-size:.92rem}
+footer a{color:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <strong>Orion Jurídico</strong>
+    <nav aria-label="Seções">
+      <a href="#solucao">Solução</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#planos">Planos</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#faq">Perguntas</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <h1>Saiba o que vence primeiro. E por quê.</h1>
+    <p>Publicações, andamentos e prazos do TJDFT organizados por urgência, para escritórios de advocacia. O sistema apoia a análise; a decisão é sempre do advogado.</p>
+    <a class="btn" href="#videos">Ver o produto</a>
+    <a class="btn ghost" href="#planos">Conhecer os planos</a>
+  </div>
+</div>
+
+<section id="problema">
+  <div class="wrap">
+    <h2>O problema</h2>
+    <p class="lead">Segundo o Perfil ADV (OAB/FGV, 2024), 72% dos advogados no Brasil são autônomos: muita responsabilidade e pouca estrutura de apoio.</p>
+    <div class="grid">
+      <div class="card"><h3>Informação espalhada</h3><p>Diário, PJe, planilha e agenda, cada um com uma parte da história.</p></div>
+      <div class="card"><h3>Contagem manual</h3><p>Disponibilização, publicação, dias úteis, feriados e suspensões.</p></div>
+      <div class="card"><h3>Decisões longas</h3><p>O comando e o prazo ficam no meio do texto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="solucao" class="alt">
+  <div class="wrap">
+    <h2>A solução</h2>
+    <p class="lead">Uma aplicação web responsiva e um aplicativo companheiro.</p>
+    <div class="grid">
+      <div class="card"><h3>Legal Mission Control</h3><p>Fila do que exige atenção, com a justificativa de cada item.</p></div>
+      <div class="card"><h3>Visão do processo</h3><p>Publicações, movimentos e decisões reunidos por processo.</p></div>
+      <div class="card"><h3>Prazos explicados</h3><p>Cálculo em dias úteis com memória de cálculo e confirmação humana.</p></div>
+      <div class="card"><h3>Análise assistida</h3><p>IA de apoio, com fontes e revisão obrigatória do advogado.</p></div>
+      <div class="card"><h3>Fontes oficiais</h3><p>DJEN, DataJud (CNJ) e Jurisprudência do TJDFT.</p></div>
+      <div class="card"><h3>No celular</h3><p>App Android com login Google e lembretes de prazo.</p></div>
+    </div>
+    <p class="note">Produto em estágio de MVP acadêmico. Alguns recursos dependem de configuração do ambiente.</p>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="wrap">
+    <h2>Vídeos</h2>
+    <p class="lead">Conheça o produto e aprenda a usar.</p>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+      <div><h3>Apresentação</h3><div id="video-promo" class="video placeholder">Vídeo de apresentação em breve</div></div>
+      <div><h3>Como usar</h3><div id="video-uso" class="video placeholder">Vídeo de instrução em breve</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="planos" class="alt">
+  <div class="wrap">
+    <h2>Planos</h2>
+    <p class="lead">Proposta comercial em validação. Os valores ainda não estão à venda.</p>
+    <div class="grid">
+      <div class="card"><h3>Solo</h3><p class="price">R$ 79<small>/mês</small></p><ul><li>1 usuário</li><li>até 100 processos</li></ul></div>
+      <div class="card"><h3>Escritório</h3><p class="price">R$ 249<small>/mês</small></p><ul><li>até 10 usuários</li><li>até 500 processos</li></ul></div>
+      <div class="card"><h3>Controladoria</h3><p class="price">R$ 790<small>/mês</small></p><ul><li>até 50 usuários</li><li>até 3.000 processos</li></ul></div>
+    </div>
+    <p class="note">Previstos 30 dias de teste gratuito, créditos adicionais de IA e implantação opcional.</p>
+  </div>
+</section>
+
+<section id="seguranca">
+  <div class="wrap">
+    <h2>Segurança e responsabilidade</h2>
+    <div class="grid">
+      <div class="card"><h3>Dados separados</h3><p>Cada escritório acessa somente os próprios dados.</p></div>
+      <div class="card"><h3>Trilha de auditoria</h3><p>Ações críticas ficam registradas.</p></div>
+      <div class="card"><h3>Sigilo respeitado</h3><p>Em segredo de justiça, apenas o que é público é tratado.</p></div>
+      <div class="card"><h3>Humano no comando</h3><p>A IA não confirma prazo nem decide pelo advogado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>O Orion substitui a conferência do prazo?</summary><p>Não. Ele apoia o controle; a conferência e a confirmação são do advogado responsável.</p></details>
+    <details><summary>O sistema toma ciência no PJe?</summary><p>Não. O MVP não realiza tomada de ciência.</p></details>
+    <details><summary>Quais tribunais são atendidos?</summary><p>O MVP é focado no TJDFT.</p></details>
+    <details><summary>O aplicativo calcula prazos?</summary><p>Não. Ele guarda lembretes informados por você, no próprio aparelho.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Orion Jurídico</strong> — Projeto Integrador IV, Ciência da Computação, CEUB (2026/2).<br>
+    Equipe: Gustavo Henrique Silva Fernandes · Ígor Tavares Rocha · João Gabriel Assunção de Labio.</p>
+    <p>Esta página não coleta dados pessoais.</p>
+  </div>
+</footer>
+
+<script>
+// Cole aqui o ID do vídeo no YouTube (o trecho depois de "v=" no endereço).
+var VIDEO_PROMOCIONAL = "";
+var VIDEO_INSTRUCAO = "";
+function montar(alvo, id, titulo) {
+  if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+  var f = document.createElement("iframe");
+  f.className = "video";
+  f.src = "https://www.youtube-nocookie.com/embed/" + id;
+  f.title = titulo;
+  f.allowFullscreen = true;
+  document.getElementById(alvo).replaceWith(f);
+}
+montar("video-promo", VIDEO_PROMOCIONAL, "Orion Jurídico: apresentação");
+montar("video-uso", VIDEO_INSTRUCAO, "Orion Jurídico: como usar");
+</script>
+</body>
+</html>
